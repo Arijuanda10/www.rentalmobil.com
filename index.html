@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Rentalmobil.com</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: #343a40;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #000000);
+            color: white;
+            padding: 50px 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            background-color: #000000;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: black;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .car-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .car {
+            background-color: black;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .car:hover {
+            transform: translateY(-5px);
+        }
+
+        .car img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .car-details {
+            padding: 20px;
+        }
+
+        .car-details h3 {
+            margin: 0;
+            color: #2c3e50;
+        }
+
+        .car-details p {
+            margin: 10px 0;
+        }
+
+        footer {
+            background-color: #000000;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>TOUR & TRAVEL RENTAL MOBIL</h1>
+    <h2>KAMI HADIR ATAS GAGASAN ANDA</h2>
+		<p>JL.MEDAN - L.PAKAM - TANJUNG MORAWA</p>
+		<p1>HUB : +62 821-6353-6349 & +62 877-7399-5172</p1>
+</header>
+
+
+<section>
+    <h2 style="text-align:center; margin-bottom:30px;">Daftar List Mobil Tersedia</h2>
+    <div class="car-list">
+        <div class="car">
+            <div class="car-details">
+                <h3>All New Xenia</h3>
+                <p>Rp 350.000 / hari</p>
+                <p>Mobil keluarga favorit dengan kenyamanan terbaik.</p>
+            </div>
+        </div>
+
+        <div class="car">
+            <div class="car-details">
+                <h3>Reborn Diesel</h3>
+                <p>Rp 550.000 / hari</p>
+                <p>Praktis dan hemat bahan bakar untuk perjalanan Anda.</p>
+            </div>
+        </div>
+
+        <div class="car">
+            <div class="car-details">
+                <h3>Reborn Bensin</h3>
+                <p>Rp 500.000 / hari</p>
+                <p>City car lincah dan bergaya untuk mobilitas tinggi.</p>
+            </div>
+        </div>
+
+        <div class="car">
+            <div class="car-details">
+                <h3>Sigra</h3>
+                <p>Rp 250.000 / hari</p>
+                <p>Mobil Keluarga Yang Nyaman.</p>
+            </div>
+        </div>
+
+        <div class="car">
+            <div class="car-details">
+                <h3>All new Avanza</h3>
+                <p>Rp 350.000 / hari</p>
+                <p>Kualitas premium untuk perjalanan bisnis maupun keluarga.</p>
+            </div>
+        </div>
+
+        <div class="car">
+            <div class="car-details">
+                <h3>Terios</h3>
+                <p>Rp 400.000 / hari</p>
+                <p>Mobil dengan kenyamanan terbaik cocok untuk keluarga.</p>
+            </div>
+        </div>
+		
+		<div class="car">
+            <div class="car-details">
+                <h3>Menyediakan Jenis Mobil Lainya</h3>
+                <p>1. Pajero</p> 
+				<p>2. Fortuner</p> 
+				<p>3. Hiace</p> 
+				<p>4. Alhpart.</p>
+            </div>
+        </div>
+		
+		<div class="car">
+            <div class="car-details">
+                <h3>Layanan :</h3>
+                <p>Terima jasa ( Supir, Rental Mobil Bulanan/ Mingguan/ Harian, Antar jemput bandara, Antar jemput pelabuhan
+								, Paket tour wisata Sumut/Luar Sumut 
+
+				<p>NB</p>
+				 <p1>:Pemesanan/booking sesuai ketentuanan yg berlaku</p> 
+				 <p1>:Rentcar lepas kunci sesuai ketentuan yang berlaku.</p1>
+				</p>
+            </div>
+        </div>
+		
+		<div class="car">
+            <div class="car-details">
+                <h3>Hubungi</h3>
+                <p>+62 821-6353-6349</p> 
+				<p>+62 877-7399-5172</p>
+                <p>Untuk Weekend/Hari Besar Harga Berbeda.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Form Booking Rental Mobil – WhatsApp Click-to-Chat</title>
+  <style>
+    :root{--brand:#0ea5e9;--bg:#0b1020;--card:#111936;--text:#e6e8ef;--muted:#9aa4b2;}
+    *{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif}
+    body{margin:0;background: linear-gradient(135deg, #2c3e50, #00ffff);;color:var(--text);}
+    .wrap{max-width:820px;margin:40px auto;padding:24px}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+    h1{margin:0 0 8px;font-size:26px}
+    p.lead{margin:0 0 18px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .grid-1{grid-template-columns:1fr}
+    label{font-size:14px;color:#c9d1e4;margin-bottom:6px;display:block}
+    input,select,textarea{width:100%;padding:12px 14px;border:1px solid rgba(255,255,255,.12);background:#0f1730;color:var(--text);border-radius:12px;outline:none}
+    textarea{min-height:90px;resize:vertical}
+    .hint{font-size:12px;color:var(--muted)}
+    .row{display:flex;gap:10px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#11a3ff,#0b72ff);color:white;cursor:pointer;font-weight:700}
+    .btn.secondary{background:#0f1730}
+    .btn:active{transform:translateY(1px)}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .footer{margin-top:18px;font-size:12px;color:var(--muted)}
+    .pill{padding:.25rem .5rem;border:1px dashed rgba(255,255,255,.2);border-radius:999px;font-size:12px}
+    .example{margin-top:18px;padding:12px;border:1px dashed rgba(255,255,255,.2);border-radius:12px;background:#0f1730}
+    @media (max-width:720px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+  <div class="wrap">
+    <div class="card">
+      <h1>Booking Rental Mobil</h1>
+      <p class="lead">Isi formulir di bawah, lalu klik <b>Chat via WhatsApp</b>. Pesan akan otomatis terisi.</p>
+
+      <!-- ✅ GANTI NOMOR WA ADMIN DI SINI (format internasional tanpa +, contoh 6281234567890) -->
+      <script>
+        const WA_ADMIN = "6282163536349"; // ← ganti ke nomor bisnis Anda
+      </script>
+
+      <form id="waForm">
+        <div class="grid">
+          <div>
+            <label>Nama Lengkap</label>
+            <input type="text" id="nama" placeholder="Ketikan Nama" required />
+          </div>
+          <div>
+            <label>Nomor WhatsApp</label>
+            <input type="tel" id="noPemesan" placeholder="62812xxxxxxx" />
+            <div class="hint">Opsional, untuk memudahkan follow-up.</div>
+          </div>
+          <div>
+            <label>Tanggal Mulai Sewa</label>
+            <input type="date" id="tglMulai" required />
+          </div>
+          <div>
+            <label>Durasi</label>
+            <div class="row">
+              <input type="number" id="durasi" min="1" value="1" style="width:120px" required />
+              <select id="satuan" style="max-width:160px">
+                <option value="hari">hari</option>
+                <option value="jam">jam</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label>Jenis Mobil</label>
+            <select id="jenisMobil" required>
+              <option value="All New Avanza/All New Xenia">All New Avanza/All New Xenia</option>
+              <option value="Innova Reborn Bensin/Solar">Innova Reborn Bensin/Solar</option>
+              <option value="Terios / Sigra">Terios / Sigra</option>
+              <option value="Fortuner / Pajero">Fortuner / Pajero</option>
+              <option value="Alphard / Hiace">Alphard / Hiace</option>
+              <option value="Lainnya">Lainnya (tulis di catatan)</option>
+            </select>
+          </div>
+          <div>
+            <label>Paket</label>
+            <select id="paket" required>
+              <option value="Lepas Kunci">Lepas Kunci</option>
+              <option value="Dengan Supir">Dengan Supir</option>
+              <option value="All-in (Supir + BBM)">All-in (Supir + BBM)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-1" style="margin-top:12px">
+          <div>
+            <label>Lokasi Jemput / Antar</label>
+            <input type="text" id="lokasi" placeholder="Alamat lengkap" required />
+          </div>
+          <div>
+            <label>Catatan Tambahan</label>
+            <textarea id="catatan" placeholder="Tambahkan Catatan"></textarea>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn" id="btnWa">📲 Chat via WhatsApp</button>
+          <button type="button" class="btn secondary" id="btnCopy">🔗 Salin Tautan</button>
+          <span class="pill">Nomor admin: <code id="noAdminShow"></code></span>
+        </div>
+      </form>
+
+      <div class="example">
+        <b>Contoh tautan langsung (tanpa form):</b>
+        <div class="hint">Gunakan format: <code>https://wa.me/qr/UHQMY4ME3UWGO1</code></div>
+        <div style="margin-top:6px">
+          <a id="contohLink" target="_blank" rel="noopener">Contoh: Tanya ketersediaan Alphard</a>
+        </div>
+      </div>
+
+      <p class="footer">Tip: format nomor pakai kode negara <b>62</b> untuk Indonesia, tanpa tanda <b>+</b> atau spasi.</p>
+    </div>
+  </div>
+
+  <script>
+    // Tampilkan nomor admin di UI
+    document.getElementById('noAdminShow').textContent = WA_ADMIN;
+
+    // Helper: encode teks WhatsApp
+    function enc(s){return encodeURIComponent(s).replace(/%20/g,'+');}
+
+    // Bangun pesan WhatsApp dari form
+    function buildMessage(){
+      const nama = document.getElementById('nama').value.trim();
+      const noPemesan = document.getElementById('noPemesan').value.trim();
+      const tglMulai = document.getElementById('tglMulai').value;
+      const durasi = document.getElementById('durasi').value;
+      const satuan = document.getElementById('satuan').value;
+      const jenis = document.getElementById('jenisMobil').value;
+      const paket = document.getElementById('paket').value;
+      const lokasi = document.getElementById('lokasi').value.trim();
+      const catatan = document.getElementById('catatan').value.trim();
+
+      const lines = [
+        `Halo Admin Rental Mobil, saya ingin booking.`,
+        `Nama: ${nama}`,
+        noPemesan? `No. WhatsApp: ${noPemesan}`: null,
+        `Jenis Mobil: ${jenis}`,
+        `Paket: ${paket}`,
+        `Mulai: ${tglMulai || '-'} | Durasi: ${durasi} ${satuan}`,
+        `Lokasi Jemput/Antar: ${lokasi}`,
+        catatan? `Catatan: ${catatan}`: null,
+        `Mohon info ketersediaan & harga. Terima kasih.`
+      ].filter(Boolean).join('\n');
+
+      return lines;
+    }
+
+    // Buat URL wa.me
+    function buildWaLink(text){
+      return `https://wa.me/${WA_ADMIN}?text=${enc(text)}`;
+    }
+
+    // Submit → buka WhatsApp
+    document.getElementById('waForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      // Validasi minimal
+      const requiredIds = ['nama','tglMulai','durasi','lokasi'];
+      for(const id of requiredIds){
+        const el = document.getElementById(id);
+        if(!el.value.trim()){ el.focus(); return; }
+      }
+      const msg = buildMessage();
+      const link = buildWaLink(msg);
+      window.open(link, '_blank');
+    });
+
+    // Tombol salin tautan
+    document.getElementById('btnCopy').addEventListener('click', async ()=>{
+      const url = buildWaLink(buildMessage());
+      try{
+        await navigator.clipboard.writeText(url);
+        alert('Tautan WhatsApp disalin!');
+      }catch(err){
+        prompt('Salin manual tautan berikut:', url);
+      }
+    });
+
+    // Tautan contoh statis
+    const contohMsg = `Halo admin, saya ingin tanya ketersediaan Alphard untuk tanggal BESOK. Mohon info harga.`;
+    const contohUrl = `https://wa.me/${WA_ADMIN}?text=${enc(contohMsg)}`;
+    document.getElementById('contohLink').href = contohUrl;
+  </script>
+</body>
+</html>
+
+		<h2 style="text-align:center; margin-bottom:30px;">Lokasi Kami</h2>	
+		<iframe 
+			src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1993.5975365040368!2d98.7746390183816!3d3.559358563794065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3031335ea0c7b6b3%3A0xe8e9debd6aef6b29!2sRental%20Mobil%20Jun!5e0!3m2!1sid!2sid!4v1696347353439!5m2!1sid!2sid" 
+			width="100%" 
+			height="300" 
+			style="border:0;" 
+			allowfullscreen="" 
+			loading="lazy" 
+			referrerpolicy="no-referrer-when-downgrade">
+		</iframe>
+<footer>
+    <p>&copy; 2025 Rental Mobil Jun. Semua Hak Dilindungi.</p>
+</footer>
+
+
+</body>
+</html>
